@@ -2,7 +2,7 @@
 
 ## 🤖 Hackathon TalentIA LAB (Appmax) — regras para o uso de IA
 
-Regulamento completo: [`docs/regulamento-talentia-lab.md`](docs/regulamento-talentia-lab.md). Em caso de dúvida, vale o texto do regulamento.
+Regulamento completo: [`regulamento-talentia-lab.md`](regulamento-talentia-lab.md). Em caso de dúvida, vale o texto do regulamento.
 
 **Evento:** 05/12/2026 (sábado), Instituto Caldeira, Porto Alegre/RS. Grupos de 3, definidos pela Organização. Prêmio: R$ 15.000,00 brutos para o grupo vencedor.
 
@@ -16,7 +16,7 @@ Regulamento completo: [`docs/regulamento-talentia-lab.md`](docs/regulamento-tale
 ### O que isso significa para o Claude neste repositório
 - Trabalhar só com os dados fictícios e os materiais do Desafio. Se aparecer algo que pareça dado real (CPF, e-mail, token, dados de cliente), parar e avisar.
 - Não buscar, acessar nem tentar acessar sistemas, credenciais ou dados reais da Appmax. Não fazer nada que afete redes ou infraestrutura (seção 15).
-- Deixar claro o que foi gerado por IA e o que foi decisão do grupo, para facilitar a explicação na apresentação. Registrar as decisões em `docs/` ou na descrição do PR.
+- Deixar claro o que foi gerado por IA e o que foi decisão do grupo, para facilitar a explicação na apresentação. Registrar as decisões num arquivo do repositório ou na descrição do PR.
 - Projeto e código principal precisam ser criados durante o evento: nada pronto de antes (item 6.7). Bibliotecas, frameworks e modelos de terceiros podem ser usados se a licença permitir, desde que listados (seção 14).
 - Nada de conteúdo ilegal, ofensivo, discriminatório, político-partidário ou sexual, nem algo que viole privacidade ou direitos de terceiros (item 6.8).
 
